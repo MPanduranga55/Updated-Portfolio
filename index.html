@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M. Panduranga | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <div class="gauge" id="gauge">
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <defs>
+        <linearGradient id="gGrad" gradientUnits="userSpaceOnUse" x1="60" y1="330" x2="340" y2="330">
+          <stop offset="0" stop-color="#7a0b0b"/>
+          <stop offset=".42" stop-color="#e10600"/>
+          <stop offset=".8" stop-color="#ff5a1f"/>
+          <stop offset="1" stop-color="#ffe4d6"/>
+        </linearGradient>
+      </defs>
+      <path class="g-track" d="M93.93,306.07 A150,150 0 1 1 306.07,306.07" pathLength="100"/>
+      <path class="g-arc" id="gArc" d="M93.93,306.07 A150,150 0 1 1 306.07,306.07" pathLength="100"/>
+      <g id="gTicks"></g>
+      <g id="gNeedle" class="g-needle" transform="rotate(135 200 200)">
+        <polygon points="186,196 322,200 186,204" fill="#ff3b30"/>
+        <polygon points="186,196 322,200 250,200" fill="#ffd9cf" opacity=".55"/>
+        <circle cx="200" cy="200" r="11" fill="#0b0b0e" stroke="#e10600" stroke-width="3"/>
+        <circle cx="200" cy="200" r="3.5" fill="#ff3b30"/>
+      </g>
+    </svg>
+    <div class="brand" id="gBrand">Pandu</div>
+    <div class="read"><div class="pct" id="gPct">0%</div><div class="msg" id="gMsg">Warming up</div></div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="mark"><i></i><span id="markName">Pandu</span></div>
+    <div class="hr"><nav class="nav" aria-label="Sections">
+      <button data-go="drive">Drive</button>
+      <button data-go="about">About</button>
+      <button data-go="education">Education</button>
+      <button data-go="skills">Skills</button>
+      <button data-go="garage">Projects</button>
+      <button data-go="contact">Contact</button>
+    </nav>
+    <button class="snd" id="sndBtn" type="button" aria-pressed="false" aria-label="Toggle engine sound"><i></i><span id="sndTxt">Sound off</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="launch" id="top" data-v="hero" aria-label="Introduction: scroll to launch the car and reveal the name">
+    <div class="lstage">
+      <canvas id="heroCar" aria-hidden="true"></canvas>
+      <div class="lui">
+        <div class="wrap">
+          <div class="ltop">
+            <p class="kicker">Portfolio</p>
+            <button class="btn small" id="rev" type="button">Rev engine</button>
+          </div>
+          <div class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="lhint" id="lhint">Lights out. Scroll to launch</p>
+        </div>
+        <div class="wrap lwrap" id="lwrap">
+          <div class="reveal" id="reveal">
+            <h1 class="name" id="heroName"><span id="heroNameText">PANDURANGA</span></h1>
+            <p class="role" id="heroRole">UI/UX designer and front-end developer</p>
+            <div class="actions" id="heroActions">
+              <button class="btn primary" type="button" data-go="garage">See the work</button>
+              <button class="btn" type="button" data-go="contact">Get in touch</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="drive" id="drive" data-v="stage" aria-label="Scroll-driven car animation: three gears of how I work">
+    <div class="stage">
+      <canvas id="stage" aria-hidden="true"></canvas>
+      <div class="stage-ui">
+        <div class="wrap">
+          <div class="hudrow">
+            <div class="pips" aria-hidden="true">Gear <span class="pip on" data-g="1">1</span><span class="pip" data-g="2">2</span><span class="pip" data-g="3">3</span></div>
+            <div class="speed" aria-hidden="true"><b id="kmh">000</b><span>km/h</span></div>
+          </div>
+          <div class="caps">
+            <div class="cap" data-i="0">
+              <p class="kicker">Gear 1 · Foundations</p>
+              <h2>Build the base</h2>
+              <p>Computer science fundamentals, data structures and algorithms, and database systems, studied through a B.Tech in AI and machine learning.</p>
+            </div>
+            <div class="cap" data-i="1">
+              <p class="kicker">Gear 2 · Full stack</p>
+              <h2>Connect the stack</h2>
+              <p>React and modern CSS on the front, Java, Spring Boot and Node.js on the back, with MySQL and MongoDB holding the data.</p>
+            </div>
+            <div class="cap" data-i="2">
+              <p class="kicker">Gear 3 · AI</p>
+              <h2>Add the intelligence</h2>
+              <p>Machine learning concepts and AI tools, from MCP-powered apps to Google APIs, turned into products people can use.</p>
+            </div>
+          </div>
+        </div>
+        <div class="hint" id="hint">Keep scrolling to drive</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">About me</p>
+        <h2>Passionate developer</h2>
+        <aside class="dcard" aria-label="Quick facts">
+          <div class="dcard-h"><span id="dcName">Pandu</span><span>No. 01</span></div>
+          <dl id="facts"></dl>
+        </aside>
+      </div>
+      <div class="bio" id="bio"></div>
+    </div>
+    <div class="wrap"><div class="focus" id="focus"></div></div>
+  </section>
+
+  <section class="sec" id="education">
+    <div class="wrap">
+      <p class="kicker">Academic path</p>
+      <h2>Education journey</h2>
+      <p class="intro">My academic path and learning milestones.</p>
+      <ol class="log" id="logList"></ol>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" data-v="skills" aria-label="Skills: five cars on a turntable, one for each skill">
+    <div class="sk-stage">
+      <canvas id="skC" aria-hidden="true"></canvas>
+      <div class="sk-ui">
+        <div class="wrap"><p class="sk-title">Technical skills · technologies and tools I work with</p><div class="sk-caps" id="skText"></div></div>
+        <div class="sk-pips" id="skPips"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="garage">
+    <div class="wrap">
+      <p class="kicker">Featured projects</p>
+      <h2>The garage</h2>
+      <p class="intro">Showcasing my recent work and achievements.</p>
+      <div class="garage-grid" id="projects"></div>
+      <p class="gh" id="ghRow" hidden><a class="btn" id="ghLink" target="_blank" rel="noopener" href="#">More projects on GitHub</a></p>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <p class="kicker">Parked and ready</p>
+      <h2>Let's take<br>a lap</h2>
+      <div class="mail" id="mailRow">
+        <code id="mailText">hello@example.com</code>
+        <button class="btn primary" id="copy" type="button">Copy email</button>
+      </div>
+      <div class="links" id="links"></div>
+    </div>
+    <canvas id="parkCar" aria-hidden="true"></canvas>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span id="footName">Pandu</span><span>Designed and built for the road ahead</span></div>
+</footer>
+
+<nav class="route" aria-label="Page progress">
+  <div class="rt" id="rt">
+    <div class="road"></div>
+    <div class="fill" id="rtFill"></div>
+    <canvas id="mini" aria-hidden="true"></canvas>
+  </div>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
